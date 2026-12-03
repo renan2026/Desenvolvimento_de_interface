@@ -1,6 +1,6 @@
 # Desenvolvimento de Interface
 
-Repositório dedicado às atividades práticas da disciplina **Desenvolvimento de Interface** no CEUB. Os materiais envolvem HTML, CSS e JavaScript, com exercícios, laboratórios, estudos de framework CSS e páginas de portfólio.
+Repositório dedicado às atividades práticas da disciplina **Desenvolvimento de Interface** no CEUB. Os materiais envolvem HTML, CSS e JavaScript, com exercícios, laboratórios, estudos de frameworks CSS e projetos de portfólio.
 
 ## Tecnologias
 
@@ -24,7 +24,16 @@ Desenvolvimento_de_interface/
 │   ├── aula03-javascript/
 │   └── Readme.md
 ├── frameworkCSS/
+│   ├── Evidência.png
+│   ├── Evidência-Reprovado.png
+│   ├── Material_Estudante_Unidade_6_CEUB.md
+│   ├── Unidade_6_Calculadora_de_Media_Laboratorio.pdf
+│   └── readme.md
 ├── Portfolio/
+│   ├── Index.html
+│   ├── Portfolio_TI_Bootstrap_Vue.html
+│   ├── Readme.md
+│   └── Unidade_7_Material_Estudante_Portfolio_TI_CEUB.pdf
 ├── Portfolio_TI_HTML_CSS_JS (1).html
 ├── LICENSE
 └── README.md
@@ -45,11 +54,8 @@ Atividades introdutórias, exercícios e material de estudo de JavaScript.
 Páginas e laboratórios desenvolvidos nas aulas de JavaScript.
 
 - [Aula 01 — JavaScript](./ProjetosWeb/aula01_javascript)
-  - Laboratórios `lab01`, `lab02` e `lab3`
 - [Aula 02 — JavaScript](./ProjetosWeb/aula02-javascript)
-  - Laboratórios `lab01_aula02` e `lab02_aula02`
 - [Aula 03 — JavaScript](./ProjetosWeb/aula03-javascript)
-  - Página principal, scripts, estilos e evidências
 - [Orientações da pasta ProjetosWeb](./ProjetosWeb/Readme.md)
 
 ## Framework CSS
@@ -64,12 +70,13 @@ Materiais, evidências e exercícios relacionados a framework CSS e interface re
 
 ## Portfólio
 
-Projetos de portfólio construídos com diferentes tecnologias.
+Projetos de portfólio construídos com HTML, CSS, JavaScript, Bootstrap e Vue.
 
-- [Portfólio HTML, CSS e JavaScript](./Portfolio/Portfolio_TI_HTML_CSS_JS.html)
+- [Portfólio — Index](./Portfolio/Index.html)
 - [Portfólio com Bootstrap e Vue](./Portfolio/Portfolio_TI_Bootstrap_Vue.html)
 - [Arquivo HTML adicional](./Portfolio_TI_HTML_CSS_JS%20(1).html)
 - [Material da Unidade 7 — Portfólio](./Portfolio/Unidade_7_Material_Estudante_Portfolio_TI_CEUB.pdf)
+- [README da pasta](./Portfolio/Readme.md)
 
 ## Como visualizar os projetos
 
@@ -85,7 +92,7 @@ git clone https://github.com/renan2026/Desenvolvimento_de_interface.git
 cd Desenvolvimento_de_interface
 ```
 
-3. Entre em uma das subpastas e abra o arquivo `index.html` ou `*.html` correspondente no navegador.
+3. Entre em uma das subpastas e abra o arquivo `index.html`, `Index.html` ou `*.html` correspondente no navegador.
 
 ## Licença
 
